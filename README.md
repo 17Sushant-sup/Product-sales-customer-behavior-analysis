@@ -86,7 +86,7 @@ The Power BI dashboard provides an interactive view of customer shopping behavio
 
 **Dashboard Preview:**
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](Power BI/dashboard.png)
 ![Dashboard Preview](dash_2.png)
 
 ## 6. Results & Insights
